@@ -36,7 +36,7 @@ jobs:
           include-templates: true
 
       - name: Import project
-        run: godot --headless --editor --path . --import
+        run: godot --headless --editor --path . --import --quit
 
       - name: Export debug APK
         run: |
